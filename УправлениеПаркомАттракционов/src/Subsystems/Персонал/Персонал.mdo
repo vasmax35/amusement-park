@@ -15,4 +15,12 @@
   <content>InformationRegister.ПлановыеОтсутствия</content>
   <content>CommonCommand.ДополнительныеОбработкиПерсонал</content>
   <content>CommonCommand.ДополнительныеОтчетыПерсонал</content>
+  <content>Catalog.Должности</content>
+  <content>Catalog.Подразделения</content>
+  <content>Catalog.ФизическиеЛица</content>
+  <content>Catalog.Сотрудники</content>
+  <content>Document.ПриемНаРаботу</content>
+  <content>Document.Перевод</content>
+  <content>Document.Увольнение</content>
+  <content>InformationRegister.КадроваяИсторияСотрудников</content>
 </mdclass:Subsystem>

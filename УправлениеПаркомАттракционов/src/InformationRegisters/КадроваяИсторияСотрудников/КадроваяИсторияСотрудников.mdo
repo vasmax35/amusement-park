@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ec3bbc4f-7cae-44e1-8443-8701a291f2b1">
+  <producedTypes>
+    <selectionType typeId="52ad2437-5919-4a5f-98a5-ee8855c04916" valueTypeId="89c0a7eb-9de2-4972-97bc-5640ac4e956a"/>
+    <listType typeId="0093bda7-c0af-4876-9ace-e6a64c85a14f" valueTypeId="7403e462-fd14-4052-9684-38670a0340ec"/>
+    <managerType typeId="3a509f91-434b-4dc2-b944-dcf21e24989f" valueTypeId="cf66fd60-4be2-4889-ab1e-93d29f568dc4"/>
+    <recordSetType typeId="4a624109-8cee-4171-9b5a-bc5be0f220a2" valueTypeId="cc50b834-a3c5-46ce-ad26-c2a6061a271d"/>
+    <recordKeyType typeId="e40de98d-a6f4-4524-aa34-70ae48963f0f" valueTypeId="6e2f267b-ed2f-43da-b0bf-64771a5d9545"/>
+    <recordType typeId="6bd7a49d-9eeb-496d-af79-53ba1e934aa8" valueTypeId="45760863-c6b8-45ad-b76e-418c93ac3046"/>
+    <recordManagerType typeId="78745b3c-8415-42a4-9b8c-62e6496c61cf" valueTypeId="9a3b61df-ad07-4d59-ad7a-996409d0df61"/>
+  </producedTypes>
+  <name>КадроваяИсторияСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кадровая история сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSliceLast>true</enableTotalsSliceLast>
+  <resources uuid="04155d51-d83c-43a8-9d8f-a4e4c1d75744">
+    <name>Должность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должность</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Должности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="fb551ce1-1d21-40b5-9c9d-75647ebb1c89">
+    <name>Подразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="9f6f4528-e7a1-4f58-897d-047886c76e86">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыСотрудников</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="530eadcc-e930-4907-a4b9-ad6bd3e467df">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

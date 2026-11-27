@@ -1373,6 +1373,10 @@
   <catalogs>Catalog.Филиалы</catalogs>
   <catalogs>Catalog.ОбщиеНастройкиАвторизацииИнтернетСервисов</catalogs>
   <catalogs>Catalog.ЭмитентыJWT</catalogs>
+  <catalogs>Catalog.Должности</catalogs>
+  <catalogs>Catalog.Подразделения</catalogs>
+  <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
   <documents>Document.ПланированиеОтсутствия</documents>
   <documents>Document.ПосещениеАттракциона</documents>
   <documents>Document.ПродажаБилета</documents>
@@ -1380,6 +1384,9 @@
   <documents>Document.ШкалаБонуснойПрограммы</documents>
   <documents>Document.СводныеПоказателиФилиалов</documents>
   <documents>Document.ЗаказНаряд</documents>
+  <documents>Document.ПриемНаРаботу</documents>
+  <documents>Document.Перевод</documents>
+  <documents>Document.Увольнение</documents>
   <enums>Enum.ВариантыОтображенияМеток</enums>
   <enums>Enum.ВариантыПубликацииДополнительныхОтчетовИОбработок</enums>
   <enums>Enum.ВариантыСжатияTIFF</enums>
@@ -1432,6 +1439,7 @@
   <enums>Enum.ВидыХраненияФайлов</enums>
   <enums>Enum.ДействияВНастройкахРаботыСФайловымАрхивом</enums>
   <enums>Enum.СпособыХраненияФайлов</enums>
+  <enums>Enum.СтатусыСотрудников</enums>
   <reports>Report.АнализЖурналаРегистрации</reports>
   <reports>Report.ДетализацияПосещений</reports>
   <reports>Report.ПродажиПоАттракционам</reports>
@@ -1580,6 +1588,7 @@
   <informationRegisters>InformationRegister.МестаХраненияДвоичныхДанных</informationRegisters>
   <informationRegisters>InformationRegister.НастройкиРаботыСФайловымАрхивом</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОХраненииДедуплицированныхФайлов</informationRegisters>
+  <informationRegisters>InformationRegister.КадроваяИсторияСотрудников</informationRegisters>
   <accumulationRegisters>AccumulationRegister.АктивныеПосещения</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.БонусныеБаллыКлиентов</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ПосещенияАттракционов</accumulationRegisters>

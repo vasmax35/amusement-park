@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38e2989f-9089-488b-b2c1-13b91068687c">
+  <producedTypes>
+    <objectType typeId="a61c7f40-7870-4a77-93a3-2cc82596f8e1" valueTypeId="05139412-d442-4654-9dd3-5a940fe3bf68"/>
+    <refType typeId="e3d3c016-4542-423d-ac0c-95388fba4aac" valueTypeId="addfbf89-ffc8-4b4c-983e-02791b7bc472"/>
+    <selectionType typeId="d6e6c855-d37e-4cc4-9cf3-e127dae63e08" valueTypeId="1fdac20f-ae04-4b77-b1ac-9d30516a7d7c"/>
+    <listType typeId="41415d51-4bcc-4bcf-bcb1-2534dac03f97" valueTypeId="419d8c77-0c83-4426-88e6-04aab1c57ec7"/>
+    <managerType typeId="c284abad-b91c-4bf9-9a46-a5b6eb233ac9" valueTypeId="11fb6cc0-6824-4adc-94c3-18482cab0b56"/>
+  </producedTypes>
+  <name>ФизическиеЛица</name>
+  <synonym>
+    <key>ru</key>
+    <value>Физические лица</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Физическое лицо</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Физические лица</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="b63454f8-bc86-4242-8653-a2fcc299379b">
+    <name>ДатаРождения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата рождения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

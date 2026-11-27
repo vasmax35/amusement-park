@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02754a65-db14-4518-aa8b-10df591747dd">
+  <producedTypes>
+    <objectType typeId="5fea7afa-066e-423b-b96e-eb4fce0ce5c8" valueTypeId="85a92763-7179-4170-8652-d03c3cca9064"/>
+    <refType typeId="314b0268-4693-4a5c-ba17-1d02af7710da" valueTypeId="320be94e-55ba-4c23-b3ea-7f79b7c25ba1"/>
+    <selectionType typeId="e6370197-5f21-429a-92e8-1d980a40b7ba" valueTypeId="c928c02e-413b-488f-b86c-04fdc769441b"/>
+    <listType typeId="6dddf5f7-1c55-4a44-b142-d04909dd123f" valueTypeId="0819bd44-7cc5-4858-90ef-ab0df60277c0"/>
+    <managerType typeId="0d4a7b97-dd58-4a54-860c-6910fc32f7a6" valueTypeId="6a1f2b51-7d01-445a-8b1d-767ab6157aa9"/>
+  </producedTypes>
+  <name>Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Сотрудник</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="e5bf1205-f0e0-40a3-b13b-e277fb2386d3">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

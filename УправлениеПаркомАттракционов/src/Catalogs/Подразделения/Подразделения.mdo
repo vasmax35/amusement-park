@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a134dbeb-a641-4f9e-b6b7-1edac48a2039">
+  <producedTypes>
+    <objectType typeId="abc13229-d923-40ba-984d-1cfad0554b81" valueTypeId="d8cda02f-db44-402f-9818-188380e73016"/>
+    <refType typeId="29ee5de1-c3ee-44ae-be31-e2d3a5d56292" valueTypeId="e9f5be2e-0278-46f9-bf18-f967b761160a"/>
+    <selectionType typeId="338543f9-74dc-4bec-be5b-39f47c8d6795" valueTypeId="2054f534-ce2a-4bed-9a78-035cfd7737a4"/>
+    <listType typeId="44c64b33-3a63-455e-a588-29545878181d" valueTypeId="fddd94f1-d645-49c2-a8d9-8f71cd3083bb"/>
+    <managerType typeId="7a22a861-aa7f-4489-a3ce-654013f3f180" valueTypeId="cdb6048d-794c-4c5d-b59a-8328048725be"/>
+  </producedTypes>
+  <name>Подразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Подразделение</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
