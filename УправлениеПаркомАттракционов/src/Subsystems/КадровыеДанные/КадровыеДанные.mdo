@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0243905d-bc8e-49be-95e4-09358e81ebc2">
+  <name>КадровыеДанные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кадровые данные</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Должности</content>
+  <content>Catalog.Подразделения</content>
+  <content>Catalog.ФизическиеЛица</content>
+  <content>Catalog.Сотрудники</content>
+  <content>Document.ПриемНаРаботу</content>
+  <content>Document.Перевод</content>
+  <content>Document.Увольнение</content>
+  <content>InformationRegister.КадроваяИсторияСотрудников</content>
+</mdclass:Subsystem>
