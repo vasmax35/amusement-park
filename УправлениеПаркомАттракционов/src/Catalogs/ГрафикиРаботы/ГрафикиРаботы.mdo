@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="916279ec-f1a0-4035-86c1-86ed9f9fa817">
+  <producedTypes>
+    <objectType typeId="7ecad4ae-14cb-4e10-aa6e-71e89740ed58" valueTypeId="0ad63271-84e5-41a7-a299-ebb0ced63acc"/>
+    <refType typeId="5e835804-c67e-43bc-8e40-d19a4bb80e58" valueTypeId="241b0317-7dcf-44c4-9027-e6798662f698"/>
+    <selectionType typeId="5f9a0305-d18c-404f-a8ae-16bb9b2ed63d" valueTypeId="9f003906-eea2-4387-b637-a76b75d17cf8"/>
+    <listType typeId="a931d9f8-9e75-4060-8320-81280e39e292" valueTypeId="cf057009-2cbf-4e29-a6c6-aeea98735786"/>
+    <managerType typeId="95d55414-fd93-4462-a6bb-6a5e71ac1e9d" valueTypeId="3511eab3-1c59-43b9-85be-284624924824"/>
+  </producedTypes>
+  <name>ГрафикиРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>График работы</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Графики работы</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ГрафикиРаботы.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="0f61aea5-c2eb-41d4-aea3-e68ff63d4469">
+    <name>ВидГрафика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид графика</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыГрафиковРаботы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9f99d86d-de50-46ed-8b6b-3869c46f23ac">
+    <name>НормаЧасовВНеделю</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма часов в неделю</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="78ecd264-2471-42cc-a7b0-0dcc0530363f">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="34757297-a485-49c8-b712-11d9d3d4fac5">
+    <producedTypes>
+      <objectType typeId="93071517-a111-4e32-b8d8-dd2633aa8d94" valueTypeId="e9415ff5-7a4a-44cd-a408-34ce40b8497e"/>
+      <rowType typeId="a7bf4c27-bb11-4652-8e83-d868a7e27b4d" valueTypeId="dcffd9b3-c899-4b5b-a035-92650b726654"/>
+    </producedTypes>
+    <name>ДниНедели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дни недели</value>
+    </synonym>
+    <attributes uuid="75eaabc2-1b3f-468a-9d91-ee8071889baf">
+      <name>ДеньНедели</name>
+      <synonym>
+        <key>ru</key>
+        <value>День недели</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ДниНедели</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="40ac7172-3997-4bc5-91e2-d4642e12ae0a">
+      <name>ВидДня</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вид дня</value>
+      </synonym>
+      <type>
+        <types>EnumRef.ВидыДнейГрафика</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d18391aa-e95a-4447-b7e8-52f994b94817">
+      <name>НачалоСмены</name>
+      <synonym>
+        <key>ru</key>
+        <value>Начало смены</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="02bb7c8f-9943-4257-a166-809099053104">
+      <name>ОкончаниеСмены</name>
+      <synonym>
+        <key>ru</key>
+        <value>Окончание смены</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="db6803e5-139a-41cc-a764-94fd7b9b36a5">
+      <name>Часов</name>
+      <synonym>
+        <key>ru</key>
+        <value>Часов</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>4</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="6311b121-b678-4cb0-afcd-b72fa437d3e5">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>График работы</value>
+    </synonym>
+  </forms>
+</mdclass:Catalog>
