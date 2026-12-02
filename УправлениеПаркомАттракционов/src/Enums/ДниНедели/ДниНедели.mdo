@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="907d80db-067d-446b-a44d-b5d9485a33c1">
+  <producedTypes>
+    <refType typeId="d46f7ee0-0c1a-4f19-b774-3f417aa18602" valueTypeId="2b539ade-30c8-4989-8a7f-693a875d9aed"/>
+    <listType typeId="e399f600-be07-468b-8cd1-06456d58e749" valueTypeId="c1bbed00-5fb0-47a0-9364-c31bfab86165"/>
+    <managerType typeId="78abf1a1-c70c-4afa-9323-c1ea1a7a9c27" valueTypeId="06e529f3-1001-45f3-9042-69ad4d8a852e"/>
+  </producedTypes>
+  <name>ДниНедели</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дни недели</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="781b178b-f004-4f9c-99c0-25f37a87774c">
+    <name>Понедельник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Понедельник</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5993c94f-ac40-4cb5-a393-7a84f9a34b3a">
+    <name>Вторник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вторник</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5995b266-3169-4e78-96f7-70ee5cdc6d4f">
+    <name>Среда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Среда</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="baa00560-29f5-44f4-a1b0-8c01a77302d6">
+    <name>Четверг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Четверг</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="02dff78c-7d1d-4f46-8116-5c5a8d7f032e">
+    <name>Пятница</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пятница</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="29d203ea-ce9a-4773-b05e-2e96c76e864b">
+    <name>Суббота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Суббота</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8e5f3e77-6e16-4897-bfae-336700ece552">
+    <name>Воскресенье</name>
+    <synonym>
+      <key>ru</key>
+      <value>Воскресенье</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

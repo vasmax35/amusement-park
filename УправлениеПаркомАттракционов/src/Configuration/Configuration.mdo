@@ -1378,6 +1378,8 @@
   <catalogs>Catalog.Подразделения</catalogs>
   <catalogs>Catalog.ФизическиеЛица</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ГрафикиРаботы</catalogs>
+  <documents>Document.ПриемНаРаботу</documents>
   <documents>Document.ПланированиеОтсутствия</documents>
   <documents>Document.ПосещениеАттракциона</documents>
   <documents>Document.ПродажаБилета</documents>
@@ -1385,7 +1387,6 @@
   <documents>Document.ШкалаБонуснойПрограммы</documents>
   <documents>Document.СводныеПоказателиФилиалов</documents>
   <documents>Document.ЗаказНаряд</documents>
-  <documents>Document.ПриемНаРаботу</documents>
   <documents>Document.Перевод</documents>
   <documents>Document.Увольнение</documents>
   <enums>Enum.ВариантыОтображенияМеток</enums>
@@ -1441,6 +1442,9 @@
   <enums>Enum.ДействияВНастройкахРаботыСФайловымАрхивом</enums>
   <enums>Enum.СпособыХраненияФайлов</enums>
   <enums>Enum.СтатусыСотрудников</enums>
+  <enums>Enum.ДниНедели</enums>
+  <enums>Enum.ВидыДнейГрафика</enums>
+  <enums>Enum.ВидыГрафиковРаботы</enums>
   <reports>Report.АнализЖурналаРегистрации</reports>
   <reports>Report.ДетализацияПосещений</reports>
   <reports>Report.ПродажиПоАттракционам</reports>
@@ -1590,6 +1594,7 @@
   <informationRegisters>InformationRegister.НастройкиРаботыСФайловымАрхивом</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОХраненииДедуплицированныхФайлов</informationRegisters>
   <informationRegisters>InformationRegister.КадроваяИсторияСотрудников</informationRegisters>
+  <informationRegisters>InformationRegister.ГрафикиРаботыСотрудников</informationRegisters>
   <accumulationRegisters>AccumulationRegister.АктивныеПосещения</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.БонусныеБаллыКлиентов</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ПосещенияАттракционов</accumulationRegisters>

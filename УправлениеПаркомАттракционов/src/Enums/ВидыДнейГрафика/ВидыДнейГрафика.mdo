@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61ce4763-9368-45d1-bf71-2a30c30da1e3">
+  <producedTypes>
+    <refType typeId="4dc8fd27-94d8-4f6b-8198-bb627edb59d4" valueTypeId="614b7c5f-1dcd-45f1-90d6-8e5ef1036e17"/>
+    <listType typeId="d89f300b-8c05-436d-88d8-05368fb43eab" valueTypeId="68d45834-60c0-44c6-85b6-3044286140eb"/>
+    <managerType typeId="a0068465-23f9-4f1d-bc05-ec53e086c9d2" valueTypeId="01a1bc8c-b59c-49e8-a656-e5e5f0f8a929"/>
+  </producedTypes>
+  <name>ВидыДнейГрафика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды дней графика</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="65daa602-bf51-4eb9-9212-3e8e692099a9">
+    <name>Рабочий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рабочий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5d6ced37-8ac5-4f63-bada-de6317b83143">
+    <name>Выходной</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выходной</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3a35d4db-4dfa-4ea4-89b1-c7fe9f17a32e">
+    <name>Сокращенный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сокращённый</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

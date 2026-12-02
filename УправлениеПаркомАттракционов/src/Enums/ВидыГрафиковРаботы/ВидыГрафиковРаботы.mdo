@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="db856d7a-5aa1-4146-8d4b-deecf7a24e1c">
+  <producedTypes>
+    <refType typeId="a6d2df59-f16f-478a-b766-cb4e67ffc15d" valueTypeId="b6c74b2d-338a-49cb-a5ae-e7bc3dcca3ae"/>
+    <listType typeId="39756cb3-29e1-4e99-9ab6-80efe44f5d0b" valueTypeId="e6336d79-0082-466d-b9d4-29315a94c141"/>
+    <managerType typeId="999296dd-04a4-428c-bae2-8801e32b9e43" valueTypeId="7ac4fe03-27f7-4a0a-8264-caf44faab58f"/>
+  </producedTypes>
+  <name>ВидыГрафиковРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды графиков работы</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="da889a2e-8f71-4161-a5ad-a7b4bd55422d">
+    <name>Пятидневка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пятидневка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="dd51336c-d60e-4efe-abb0-b4146c697476">
+    <name>Шестидневка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шестидневка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="556c889e-27f4-4c8a-a86d-93c11861c50c">
+    <name>Сменный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сменный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c2722e40-a6b7-4761-a081-108a3bb3fd16">
+    <name>Индивидуальный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индивидуальный</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

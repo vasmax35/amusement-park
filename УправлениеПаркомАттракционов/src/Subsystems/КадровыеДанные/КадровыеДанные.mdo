@@ -15,4 +15,6 @@
   <content>Document.Перевод</content>
   <content>Document.Увольнение</content>
   <content>InformationRegister.КадроваяИсторияСотрудников</content>
+  <content>Catalog.ГрафикиРаботы</content>
+  <content>InformationRegister.ГрафикиРаботыСотрудников</content>
 </mdclass:Subsystem>
