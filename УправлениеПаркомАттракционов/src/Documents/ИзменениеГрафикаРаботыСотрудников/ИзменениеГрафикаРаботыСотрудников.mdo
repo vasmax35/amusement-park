@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="45e0a851-7fcd-44a2-8a30-d258bff212c4">
+  <producedTypes>
+    <objectType typeId="5f11cb96-9029-4067-a04a-751c13e22a3d" valueTypeId="b2593a21-365a-41f6-a949-00adc175c555"/>
+    <refType typeId="33e94660-d56b-4206-8dbe-d7f9d8e2f306" valueTypeId="2b5f14b4-82ec-49e1-93fc-6e2df77c0ca9"/>
+    <selectionType typeId="0af24503-5fa7-43ce-9742-45c0920dbe27" valueTypeId="83fe3f6f-8bfc-4cd9-8b1b-f3d00a0f9538"/>
+    <listType typeId="b88d7584-5d11-45d4-b0a1-41b253aeeaac" valueTypeId="7c6e411a-cdd4-419d-84f8-7aff48c0b8f2"/>
+    <managerType typeId="96cd12db-fd86-4842-ac5d-f5ea683ab68a" valueTypeId="80a727ab-aa96-4ab4-b476-61dbfdc55b7a"/>
+  </producedTypes>
+  <name>ИзменениеГрафикаРаботыСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение графика работы сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Изменение графика работы сотрудников</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Изменения графиков работы сотрудников</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ИзменениеГрафикаРаботыСотрудников.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>InformationRegister.ГрафикиРаботыСотрудников</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="0ee6f899-ba5d-4f8e-9426-3c1ba96c7b25">
+    <name>ДатаИзменения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата изменения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="81189a1b-7656-4d68-9a89-8c803bda9c8a">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="a1565a3d-5f7a-4585-a934-c0dbaa327116">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+  </forms>
+  <tabularSections uuid="34f47fc4-6a0c-4b2b-8f3e-a4f9997120c0">
+    <producedTypes>
+      <objectType typeId="22f76cc4-02cd-4d03-bd4c-a96f6c930f01" valueTypeId="99f2c5cf-af95-4e6b-824f-5aeae7c70712"/>
+      <rowType typeId="24acd41f-740b-4620-aebf-959839d796c4" valueTypeId="8dad876d-828c-4fc4-98fc-426dc2ff68f8"/>
+    </producedTypes>
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <attributes uuid="13331772-c65c-477b-87e2-29989a1dbf6d">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="01e36f8d-7b4c-42fb-828c-33687fa5ae6f">
+      <name>ГрафикРаботы</name>
+      <synonym>
+        <key>ru</key>
+        <value>График работы</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ГрафикиРаботы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

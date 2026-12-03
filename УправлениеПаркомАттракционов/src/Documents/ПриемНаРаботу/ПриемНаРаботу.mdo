@@ -33,6 +33,7 @@
   <defaultObjectForm>Document.ПриемНаРаботу.Form.ФормаДокумента</defaultObjectForm>
   <defaultListForm>Document.ПриемНаРаботу.Form.ФормаСписка</defaultListForm>
   <registerRecords>InformationRegister.КадроваяИсторияСотрудников</registerRecords>
+  <registerRecords>InformationRegister.ГрафикиРаботыСотрудников</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="001f488b-5ec1-49fa-8396-889cdddb5eb7">
@@ -109,6 +110,21 @@
       <stringQualifiers/>
     </type>
     <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="88eb2273-af8e-4ed2-857c-ceeaf5c858c2">
+    <name>ГрафикРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>График работы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ГрафикиРаботы</types>
+    </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>

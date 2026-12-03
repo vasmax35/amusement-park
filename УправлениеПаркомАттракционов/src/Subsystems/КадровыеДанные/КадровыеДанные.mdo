@@ -17,4 +17,5 @@
   <content>InformationRegister.КадроваяИсторияСотрудников</content>
   <content>Catalog.ГрафикиРаботы</content>
   <content>InformationRegister.ГрафикиРаботыСотрудников</content>
+  <content>Document.ИзменениеГрафикаРаботыСотрудников</content>
 </mdclass:Subsystem>

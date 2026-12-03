@@ -1389,6 +1389,7 @@
   <documents>Document.ЗаказНаряд</documents>
   <documents>Document.Перевод</documents>
   <documents>Document.Увольнение</documents>
+  <documents>Document.ИзменениеГрафикаРаботыСотрудников</documents>
   <enums>Enum.ВариантыОтображенияМеток</enums>
   <enums>Enum.ВариантыПубликацииДополнительныхОтчетовИОбработок</enums>
   <enums>Enum.ВариантыСжатияTIFF</enums>
